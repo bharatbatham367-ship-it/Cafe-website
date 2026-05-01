@@ -1,0 +1,100 @@
+
+Hi this is bharat prakash batham from the regular customer of the blinkit this is so frustrating for the big shark like blinkit just fooling the customers in front of all you guys and running bussiness like this 
+
+I am attaching the screenshot why they are charging for the surcharge fees if they doesn't have employee's so they will charge customer to pay into this to get his groceries seriously you are doing bussiness or making Indians fraud @blinkit 
+Make it professionally and keep adding blinkit cons
+Show more
+
+Writing
+Hi, this is Bharat Prakash Batham, a regular customer of Blinkit.
+
+I’m बेहद frustrated with the kind of experience I’m facing. It’s honestly disappointing to see a big brand like Blinkit adding “surcharge fees” and passing operational challenges onto customers. If there is a shortage of delivery partners or staff, why should customers be the ones paying extra for it?
+
+This doesn’t feel like good customer service — it feels like customers are being taken for granted. Transparency matters, and so does fairness. Hidden or unclear charges damage trust.
+
+Cons I’ve noticed:
+• Unjustified surcharge fees
+• Lack of transparency in pricing
+• Poor customer experience during peak times
+• Shifting operational costs onto customers
+• No clear explanation for extra charges
+
+I hope Blinkit addresses this seriously and improves its policies. Loyal customers deserve better than this.
+
+#Blinkit #CustomerExperience #ConsumerRights #UnfairCharges
+
+
+
+website development project .pdf
+PDF
+Decode this and make a site and add everything which is written in the pdf 
+
+Simple Cafe Website
+· html
+<head>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#menu">Menu</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+<section id="home">
+  <h2>Home</h2>
+  <p>Welcome to our café. We offer delicious food and drinks in a friendly environment.</p>
+  <h3>Popular Items</h3>
+  <ul>
+    <li>Coffee</li>
+    <li>Sandwiches</li>
+    <li>Cakes</li>
+  </ul>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>Our café started with a passion for good food and community.</p>
+  <p>We believe in quality, comfort, and great service.</p>
+</section>
+
+<section id="menu">
+  <h2>Menu</h2>
+  <h3>Breakfast</h3>
+  <ul>
+    <li>Pancakes</li>
+    <li>Omelette</li>
+  </ul>
+  <h3>Lunch</h3>
+  <ul>
+    <li>Burger</li>
+    <li>Pasta</li>
+  </ul>
+  <h3>Drinks & Desserts</h3>
+  <ul>
+    <li>Tea</li>
+    <li>Ice Cream</li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <form>
+    <input type="text" placeholder="Your Name" required><br><br>
+    <input type="email" placeholder="Your Email" required><br><br>
+    <textarea placeholder="Your Message"></textarea><br><br>
+    <button class="btn">Send</button>
+  </form>
+  <p>Phone: 1234567890</p>
+  <p>Email: cafe@example.com</p>
+  <p>Address: Your City</p>
+</section>
+
+</div>
+
+<footer>
+  <p>Follow us on social media</p>
+  <p>© 2026 Simple Café</p>
+</footer>
+
+</body>
+</html>
